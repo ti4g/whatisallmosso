@@ -14,55 +14,46 @@ const ULTIMA_ATUALIZACAO = '16/11/2026';
 const CARDAPIO = {
   0: null,
   1: {
-    data: '09/11', emoji: '🍗',
+    data: '16/11', emoji: '🥩',
     items: [
-      { label: 'Prato Proteico', icon: '🍗', name: 'Bife de frango' },
-      { label: 'Guarnição',      icon: '🍠', name: 'Batata doce rústica' },
-      { label: 'Salada',         icon: '🥗', name: 'Acelga e pepino' },
-      { label: 'Acompanhamento', icon: '🍚', name: 'Arroz e feijão' },
-      { label: 'Vegetariano',    icon: '🌱', name: 'PTS à jardineira' },
-    ]
-  },
-  2: {
-    data: '10/11', emoji: '🥩',
-    items: [
-      { label: 'Prato Proteico', icon: '🥩', name: 'Carne de panela' },
-      { label: 'Guarnição',      icon: '🍝', name: 'Macarrão alho e óleo' },
-      { label: 'Salada',         icon: '🥗', name: 'Cenoura e alface' },
-      { label: 'Acompanhamento', icon: '🍚', name: 'Arroz e feijão' },
-      { label: 'Vegetariano',    icon: '🌱', name: 'Almôndegas de PTS' },
-    ]
-  },
-  3: {
-    data: '11/11', emoji: '🍖',
-    items: [
-      { label: 'Prato Proteico', icon: '🍖', name: 'Grelhado misto (frango e calabresa)' },
-      { label: 'Guarnição',      icon: '🥗', name: 'Maionese de legumes' },
-      { label: 'Salada',         icon: '🥗', name: 'Salada mista' },
-      { label: 'Acompanhamento', icon: '🍚', name: 'Arroz e feijão' },
-      { label: 'Vegetariano',    icon: '🥒', name: 'Abobrinha recheada' },
-    ]
-  },
-  4: {
-    data: '12/11', emoji: '🥩',
-    items: [
-      { label: 'Prato Proteico', icon: '🥩', name: 'Lasanha de carne' },
-      { label: 'Guarnição',      icon: '🟣', name: 'Beterraba cozida' },
-      { label: 'Salada',         icon: '🥗', name: 'Couve, alface e pepino' },
+      { label: 'Prato Proteico', icon: '🥩', name: 'Tiras de carne' },
+      { label: 'Guarnição',      icon: '🟤', name: 'Farofa' },
+      { label: 'Salada',         icon: '🥗', name: 'Alface e beterraba' },
       { label: 'Acompanhamento', icon: '🍚', name: 'Arroz e feijão' },
       { label: 'Vegetariano',    icon: '🌱', name: 'Lasanha de PTS' },
     ]
   },
-  5: {
-    data: '13/11', emoji: '🍗',
+  2: {
+    data: '17/11', emoji: '🍗',
     items: [
-      { label: 'Prato Proteico', icon: '🍗', name: 'Frango assado' },
-      { label: 'Guarnição',      icon: '🥔', name: 'Purê de batata' },
-      { label: 'Salada',         icon: '🥗', name: 'Beterraba e alface' },
+      { label: 'Prato Proteico', icon: '🍗', name: 'Strogonoff de frango' },
+      { label: 'Guarnição',      icon: '🥔', name: 'Batata palha' },
+      { label: 'Salada',         icon: '🥗', name: 'Acelga, couve e pepino' },
       { label: 'Acompanhamento', icon: '🍚', name: 'Arroz e feijão' },
-      { label: 'Vegetariano',    icon: '🍳', name: 'Omelete de forno' },
+      { label: 'Vegetariano',    icon: '🫘', name: 'Strogonoff de grão de bico' },
     ]
   },
+  3: {
+    data: '18/11', emoji: '🥩',
+    items: [
+      { label: 'Prato Proteico', icon: '🥩', name: 'Panqueca de carne' },
+      { label: 'Guarnição',      icon: '🥕', name: 'Cenoura cozida' },
+      { label: 'Salada',         icon: '🥗', name: 'Salada mista' },
+      { label: 'Acompanhamento', icon: '🍚', name: 'Arroz e feijão' },
+      { label: 'Vegetariano',    icon: '🌱', name: 'Panqueca de PTS' },
+    ]
+  },
+  4: {
+    data: '19/11', emoji: '🍗',
+    items: [
+      { label: 'Prato Proteico', icon: '🍗', name: 'Bife de frango' },
+      { label: 'Guarnição',      icon: '🍝', name: 'Macarrão à bolonhesa' },
+      { label: 'Salada',         icon: '🥗', name: 'Alface e cenoura' },
+      { label: 'Acompanhamento', icon: '🍚', name: 'Arroz e feijão' },
+      { label: 'Vegetariano',    icon: '🍳', name: 'Omelete de legumes' },
+    ]
+  },
+  5: null,
   6: null,
 };
 // ─────────────────────────────────────────
