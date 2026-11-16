@@ -167,7 +167,7 @@ document.getElementById("header-date").textContent =
 
 // Injeta link do WhatsApp
 const atualizadoEl = document.getElementById("ultima-atualizacao");
-if (atualizadoEl) atualizadoEl.textContent = `🔄 Cardápio atualizado em ${ULTIMA_ATUALIZACAO}`;
+if (atualizadoEl) atualizadoEl.textContent = `🔄 Atualizado em ${ULTIMA_ATUALIZACAO}`;
 
 const waLink = document.getElementById("wa-link");
 if (waLink) waLink.href = WA_LINK;

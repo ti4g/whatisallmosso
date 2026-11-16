@@ -871,4 +871,20 @@ header p {
 @media (min-width: 1500px) {
   .app { max-width: 1340px; }
 }
-.ultima-atualizacao { display: inline-block; margin-top: 4px; opacity: 0.7; font-size: 0.8em; }
+/* ── SELO DE ÚLTIMA ATUALIZAÇÃO ── */
+.update-badge {
+  position: relative;
+  display: table;
+  margin: 10px auto 0;
+  background: rgba(255,255,255,0.18);
+  border: 1px solid rgba(255,255,255,0.35);
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 30px;
+}
+.update-badge:empty { display: none; }
+@media (min-width: 1024px) {
+  header .update-badge { margin: 0 0 0 10px; font-size: 0.85rem; padding: 7px 14px; }
+}
