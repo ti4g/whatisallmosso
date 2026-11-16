@@ -8,6 +8,9 @@
 // ✏️  Atualize aqui toda semana!
 // 1 = Segunda | 2 = Terça | 3 = Quarta | 4 = Quinta | 5 = Sexta
 // ─────────────────────────────────────────
+// ✏️  Data em que o cardápio foi atualizado (DD/MM/AAAA)
+const ULTIMA_ATUALIZACAO = '16/11/2026';
+
 const CARDAPIO = {
   0: null,
   1: {
@@ -163,6 +166,9 @@ document.getElementById("header-date").textContent =
   `${DIAS[today]}, ${now.getDate()} de ${MESES[now.getMonth()]}`;
 
 // Injeta link do WhatsApp
+const atualizadoEl = document.getElementById("ultima-atualizacao");
+if (atualizadoEl) atualizadoEl.textContent = `🔄 Cardápio atualizado em ${ULTIMA_ATUALIZACAO}`;
+
 const waLink = document.getElementById("wa-link");
 if (waLink) waLink.href = WA_LINK;
 
