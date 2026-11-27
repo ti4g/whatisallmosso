@@ -9,58 +9,58 @@
 // 1 = Segunda | 2 = Terça | 3 = Quarta | 4 = Quinta | 5 = Sexta
 // ─────────────────────────────────────────
 // ✏️  Data em que o cardápio foi atualizado (DD/MM/AAAA)
-const ULTIMA_ATUALIZACAO = '21/11/2026';
+const ULTIMA_ATUALIZACAO = '27/11/2026';
 
 const CARDAPIO = {
   0: null,
   1: {
-    data: '23/11', emoji: '🍗',
+    data: '30/11', emoji: '🥩',
     items: [
-      { label: 'Prato Proteico', icon: '🍗', name: 'Frango assado' },
-      { label: 'Guarnição',      icon: '🌭', name: 'Macarrão com salsicha' },
-      { label: 'Salada',         icon: '🥗', name: 'Cenoura e alface' },
+      { label: 'Prato Proteico', icon: '🥩', name: 'Carne de panela' },
+      { label: 'Guarnição',      icon: '🍝', name: 'Macarrão alho e óleo' },
+      { label: 'Salada',         icon: '🥗', name: 'Alface e cenoura' },
       { label: 'Acompanhamento', icon: '🍚', name: 'Arroz e feijão' },
-      { label: 'Vegetariano',    icon: '🌱', name: 'Discos de PTS' },
+      { label: 'Vegetariano',    icon: '🌱', name: 'PTS à jardineira' },
     ]
   },
   2: {
-    data: '24/11', emoji: '🥩',
+    data: '01/12', emoji: '🍗',
     items: [
-      { label: 'Prato Proteico', icon: '🥩', name: 'Lasanha de carne' },
-      { label: 'Guarnição',      icon: '🥔', name: 'Batata palha' },
-      { label: 'Salada',         icon: '🥗', name: 'Salada mista' },
+      { label: 'Prato Proteico', icon: '🍗', name: 'Coxa e sobrecoxa' },
+      { label: 'Guarnição',      icon: '🥦', name: 'Mix de legumes' },
+      { label: 'Salada',         icon: '🥗', name: 'Acelga e pepino' },
       { label: 'Acompanhamento', icon: '🍚', name: 'Arroz e feijão' },
-      { label: 'Vegetariano',    icon: '🌱', name: 'Lasanha de PTS' },
+      { label: 'Vegetariano',    icon: '🥚', name: 'Parmegiana de ovo' },
     ]
   },
   3: {
-    data: '25/11', emoji: '🫘',
+    data: '02/12', emoji: '🥩',
     items: [
-      { label: 'Prato Proteico', icon: '🫘', name: 'Feijoada' },
-      { label: 'Guarnição',      icon: '🟤', name: 'Farofa' },
-      { label: 'Salada',         icon: '🥗', name: 'Couve e acelga' },
-      { label: 'Acompanhamento', icon: '🍚', name: 'Arroz' },
-      { label: 'Vegetariano',    icon: '🌱', name: 'Feijoada vegetariana' },
+      { label: 'Prato Proteico', icon: '🥩', name: 'Strogonoff de carne' },
+      { label: 'Guarnição',      icon: '🥔', name: 'Batata palha' },
+      { label: 'Salada',         icon: '🥗', name: 'Couve e repolho' },
+      { label: 'Acompanhamento', icon: '🍚', name: 'Arroz e feijão' },
+      { label: 'Vegetariano',    icon: '🌱', name: 'Strogonoff de PTS' },
     ]
   },
   4: {
-    data: '26/11', emoji: '🍖',
+    data: '03/12', emoji: '🍗',
     items: [
-      { label: 'Prato Proteico', icon: '🍖', name: 'Almôndegas ao molho' },
-      { label: 'Guarnição',      icon: '🥔', name: 'Purê de batata' },
-      { label: 'Salada',         icon: '🥗', name: 'Beterraba e alface' },
+      { label: 'Prato Proteico', icon: '🍗', name: 'Panqueca de frango' },
+      { label: 'Guarnição',      icon: '🟣', name: 'Beterraba cozida' },
+      { label: 'Salada',         icon: '🥗', name: 'Salada mista' },
       { label: 'Acompanhamento', icon: '🍚', name: 'Arroz e feijão' },
-      { label: 'Vegetariano',    icon: '🌱', name: 'Almôndegas de PTS' },
+      { label: 'Vegetariano',    icon: '🌱', name: 'Panqueca de PTS' },
     ]
   },
   5: {
-    data: '27/11', emoji: '🍗',
+    data: '04/12', emoji: '🥩',
     items: [
-      { label: 'Prato Proteico', icon: '🍗', name: 'Bife de frango' },
-      { label: 'Guarnição',      icon: '🥦', name: 'Mix de legumes' },
-      { label: 'Salada',         icon: '🥗', name: 'Repolho branco, repolho roxo e couve' },
+      { label: 'Prato Proteico', icon: '🥩', name: 'Tiras aceboladas' },
+      { label: 'Guarnição',      icon: '🟤', name: 'Farofa' },
+      { label: 'Salada',         icon: '🥗', name: 'Alface e beterraba' },
       { label: 'Acompanhamento', icon: '🍚', name: 'Arroz e feijão' },
-      { label: 'Vegetariano',    icon: '🍳', name: 'Omelete de legumes' },
+      { label: 'Vegetariano',    icon: '🌱', name: 'PTS acebolada' },
     ]
   },
   6: null,
